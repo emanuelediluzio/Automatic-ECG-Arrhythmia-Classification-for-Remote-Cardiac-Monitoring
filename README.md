@@ -36,6 +36,3 @@ Il modello ha dimostrato prestazioni eccellenti nel rilevamento delle anomalie c
 ## 📝 Disclaimer
 *Generative AI tools were used during this project as a support for code verification, language revision, and presentation structuring. Clinical reasoning and final implementation were carried out by the student.*
 
----
-**Autore:** Emanuele Di Luzio
-**Corso:** Sistemi Virtuali in Sanità (Virtual Systems in Healthcare)
